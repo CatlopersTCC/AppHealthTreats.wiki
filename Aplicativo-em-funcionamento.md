@@ -94,3 +94,4 @@ Abaixo, algumas linhas de código em relação ao processo descrito acima:
 
 *Codificação do aplicativo da empresa cliente*
 
+![WhatsApp Image 2024-11-30 at 09 41 04](https://github.com/user-attachments/assets/59fc8b8e-4351-4d8f-a957-78fbaf087992)
